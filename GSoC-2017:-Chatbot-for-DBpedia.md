@@ -59,3 +59,9 @@ Following list of tools and technologies have been finalized.
 ### Week 2: May 11 to May 17 (to be done)
 * Uploaded progress page
 * Created initial REST application using Java and Spring and deployed a simple echo bot on Facebook. 
+* Migrated from Gradle to Maven
+* Added support for static pages. Created index page
+* Integrated node, npm and bower as part of maven since it is needed for frontend support.
+* Modified code to be compatible with Heroku which is used for initial testing
+
+### Week 3: May 18 to May 24
