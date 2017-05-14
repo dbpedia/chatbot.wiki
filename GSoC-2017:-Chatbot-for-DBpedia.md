@@ -32,7 +32,6 @@ Following list of tools and technologies have been finalized.
 
 ## Front End Technologies
 * **Node & NPM:** Installing and managing front end tools such as Bower
-* **Bower:** Front end package management
 * **Bootstrap:** Responsive CSS Framework
 * **React:** For Javascript Interactions and building interactive UI Components
 
