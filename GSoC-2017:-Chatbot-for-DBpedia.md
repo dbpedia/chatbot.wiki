@@ -34,6 +34,7 @@ Following list of tools and technologies have been finalized.
 * **Node & NPM:** Installing and managing front end tools such as Bower
 * **Bootstrap:** Responsive CSS Framework
 * **React:** For Javascript Interactions and building interactive UI Components
+* **WebPack:** NEEDS TO BE UPDATED
 
 ## Tools
 * **IntelliJ:** Java IDE
@@ -66,7 +67,11 @@ Following list of tools and technologies have been finalized.
 * Created initial REST application using Java and Spring and deployed a simple echo bot on Facebook. 
 * Migrated from Gradle to Maven
 * Added support for static pages. Created index page
-* Integrated node, npm and bower as part of maven since it is needed for frontend support.
+* Integrated node, npm and webpack as part of maven since it is needed for frontend support.
 * Modified code to be compatible with Heroku which is used for initial testing
 
 ### Week 3: May 18 to May 24
+* Created Chat UI based on Bootstrap Material Design
+* Added Favicon
+* Made chat interface mobile compatible
+* Styling of Chat Bubbles and Animations
