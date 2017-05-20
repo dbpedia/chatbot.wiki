@@ -34,7 +34,7 @@ Following list of tools and technologies have been finalized.
 * **Node & NPM:** Installing and managing front end tools such as Bower
 * **Bootstrap:** Responsive CSS Framework
 * **React:** For Javascript Interactions and building interactive UI Components
-* **WebPack:** NEEDS TO BE UPDATED
+* **WebPack:** Bundler used for compiling React JSX to browser compatible and minified JS as well as LESS to CSS.
 
 ## Tools
 * **IntelliJ:** Java IDE
@@ -75,3 +75,4 @@ Following list of tools and technologies have been finalized.
 * Added Favicon
 * Made chat interface mobile compatible
 * Styling of Chat Bubbles and Animations
+* Migrated LESS compilation to WebPack and removed Grunt completely from the project. Grunt was initially used for LESS compilation.
