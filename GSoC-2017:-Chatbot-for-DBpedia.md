@@ -76,3 +76,5 @@ Following list of tools and technologies have been finalized.
 * Made chat interface mobile compatible
 * Styling of Chat Bubbles and Animations
 * Migrated LESS compilation to WebPack and removed Grunt completely from the project. Grunt was initially used for LESS compilation.
+* Added Starter conversation template for the Chatbot so as to set initial expectations for the user
+* Created a general library for handling text and carousel responses across platforms
