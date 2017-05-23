@@ -62,7 +62,7 @@ Following list of tools and technologies have been finalized.
     * Git for version control along with GitHub for managing repo 
     * GitLab for Continuous Integration
 
-### Week 2: May 11 to May 17 (to be done)
+### Week 2: May 11 to May 17
 * Uploaded progress page
 * Created initial REST application using Java and Spring and deployed a simple echo bot on Facebook. 
 * Migrated from Gradle to Maven
