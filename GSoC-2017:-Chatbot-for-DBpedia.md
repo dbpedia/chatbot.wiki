@@ -25,7 +25,7 @@ The process by which the Chatbot server handles requests can be divided into 6 s
 # Data Engineering
 
 ## Data Sources
-* **DBpedia Discussion and Developers Mailing Lists:** Collected mailing list to find interesting question answer threads that could be potentially useful.
+* **DBpedia Discussion and Developers Mailing Lists:** Collected mailing list to find interesting question answer threads that could be used for creating conversational scenarios for the bot.
 
 ## Data Cleanup Tasks
 
