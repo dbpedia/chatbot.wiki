@@ -22,6 +22,35 @@ The process by which the Chatbot server handles requests can be divided into 6 s
 * **Generate Response:** The extracted response is summarized as needed using existing summarization tools and the response is customized for each platform.
 * **Send Response:** Finally the response is sent back to each platform. Additionally, for the web interface, the client side code to handle the responses are written using standard frontend technologies such as HTML, CSS and Javascript.
 
+# Data Engineering
+
+## Data Sources
+* **DBpedia Discussion and Developers Mailing Lists:** Collected mailing list to find interesting question answer threads that could be potentially useful.
+
+## Data Cleanup Tasks
+
+### Mailing List
+The mailing list dump (mbox file) was taken as input and pre-processed to remove undesired messages based on the criteria mentioned in subsequent sections. The result from pre-processing was stored in a JSON file with the key being the subject and all associated messages were stored as an array for further processing.
+
+#### Exclusions
+* Removed all messages that are request for comments, call for papers, announcements etc.
+* Removed messages that do not have question words in their subject or body. Question words considered are:
+** What
+** When
+** Why
+** Which
+** Who
+** How
+** Whose
+** Whom
+
+#### Message Subject
+* Removed words such as reply, fwd etc.
+
+#### Message Body
+* Removed reply sections to reduce redundancy
+* Removed unnecessary HTML tags, Whitespaces, Newlines, etc.
+
 # Tools & Technologies
 Following list of tools and technologies have been finalized.
 ## Server Side Technologies
@@ -80,3 +109,8 @@ Following list of tools and technologies have been finalized.
 * Created a general library for handling text and carousel responses across platforms
 
 ### Week 4: May 25 to May 31
+* Received mailbox dump of dbpedia-discussion mailing list.
+* Wrote pre-processing scripts in Python to extract interesting question answering threads that can be used for Machine Learning.
+* The pre-processed data is stored in JSON with the subject of the messages as the key and the corresponding messages as an array.
+
+### Week 5: Jun 1 to Jun 7
