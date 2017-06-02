@@ -35,14 +35,14 @@ The mailing list dump (mbox file) was taken as input and pre-processed to remove
 #### Exclusions
 * Removed all messages that are request for comments, call for papers, announcements etc.
 * Removed messages that do not have question words in their subject or body. Question words considered are:
-** What
-** When
-** Why
-** Which
-** Who
-** How
-** Whose
-** Whom
+    * What
+    * When
+    * Why
+    * Which
+    * Who
+    * How
+    * Whose
+    * Whom
 
 #### Message Subject
 * Removed words such as reply, fwd etc.
