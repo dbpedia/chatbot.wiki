@@ -114,3 +114,7 @@ Following list of tools and technologies have been finalized.
 * The pre-processed data is stored in JSON with the subject of the messages as the key and the corresponding messages as an array.
 
 ### Week 5: Jun 1 to Jun 7
+* Integrated QANARY API
+* Passed incoming requests to QANARY and used the responses to query DBpedia using Jena
+* Created basic generic responses using result from DBpedia based on common properties such as abstract, label, wikipedia link etc
+* Created corresponding card and button interface
