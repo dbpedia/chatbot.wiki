@@ -80,8 +80,7 @@ Following list of tools and technologies have been finalized.
 # Weekly Updates
 > The following section tracks the weekly progress that was completed.
 
-## Community Bonding Period
-### Week 1: May 4 to May 10
+## Week 1: May 4 to May 10
 * Touch base with mentor (Ricardo)
 * Subscribed to DBpedia Developer and Discussion Mailing Lists
 * Created GitHub Repository
@@ -91,7 +90,7 @@ Following list of tools and technologies have been finalized.
     * Git for version control along with GitHub for managing repo 
     * GitLab for Continuous Integration
 
-### Week 2: May 11 to May 17
+## Week 2: May 11 to May 17
 * Uploaded progress page
 * Created initial REST application using Java and Spring and deployed a simple echo bot on Facebook. 
 * Migrated from Gradle to Maven
@@ -99,7 +98,7 @@ Following list of tools and technologies have been finalized.
 * Integrated node, npm and webpack as part of maven since it is needed for frontend support.
 * Modified code to be compatible with Heroku which is used for initial testing
 
-### Week 3: May 18 to May 24
+## Week 3: May 18 to May 24
 * Created Chat UI based on Bootstrap Material Design
 * Added Favicon
 * Made chat interface mobile compatible
@@ -108,17 +107,17 @@ Following list of tools and technologies have been finalized.
 * Added Starter conversation template for the Chatbot so as to set initial expectations for the user
 * Created a general library for handling text and carousel responses across platforms
 
-### Week 4: May 25 to May 31
+## Week 4: May 25 to May 31
 * Received mailbox dump of dbpedia-discussion mailing list.
 * Wrote pre-processing scripts in Python to extract interesting question answering threads that can be used for Machine Learning.
 * The pre-processed data is stored in JSON with the subject of the messages as the key and the corresponding messages as an array.
 
-### Week 5: Jun 1 to Jun 7
+## Week 5: Jun 1 to Jun 7
 * Integrated QANARY API
 * Passed incoming requests to QANARY and used the responses to query DBpedia using Jena
 * Created basic generic responses using result from DBpedia based on common properties such as abstract, label, wikipedia link etc
 * Created corresponding card and button interface
 
-### Week 6: Jun 8 to Jun 14
+## Week 6: Jun 8 to Jun 14
 * Performed clustering on subjects using TFIDF 
 * Identified interesting clusters which can be converted to RiveScript
