@@ -119,6 +119,6 @@ Following list of tools and technologies have been finalized.
 * Created basic generic responses using result from DBpedia based on common properties such as abstract, label, wikipedia link etc
 * Created corresponding card and button interface
 
-### Week 6: Jun 8 to Jun 7
+### Week 6: Jun 8 to Jun 14
 * Performed clustering on subjects using TFIDF 
 * Identified interesting clusters which can be converted to RiveScript
