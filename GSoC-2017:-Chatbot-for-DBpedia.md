@@ -118,3 +118,7 @@ Following list of tools and technologies have been finalized.
 * Passed incoming requests to QANARY and used the responses to query DBpedia using Jena
 * Created basic generic responses using result from DBpedia based on common properties such as abstract, label, wikipedia link etc
 * Created corresponding card and button interface
+
+### Week 6: Jun 8 to Jun 7
+* Performed clustering on subjects using TFIDF 
+* Identified interesting clusters which can be converted to RiveScript
