@@ -121,3 +121,10 @@ Following list of tools and technologies have been finalized.
 ## Week 6: Jun 8 to Jun 14
 * Performed clustering on subjects using TFIDF 
 * Identified interesting clusters which can be converted to RiveScript
+* Created RiveScript for handling DBpedia queries such as: 
+    * What is DBpedia 
+    * Check if DBpedia is live or not
+* Created new type of component called ButtonText which combines text with button
+* Generalized RiveScript responses to include JSON objects as well as text messages to support more sophisticated functionality
+* Added UUID support to uniquely identify a user in Web Interface
+* Added more bot substitutions
