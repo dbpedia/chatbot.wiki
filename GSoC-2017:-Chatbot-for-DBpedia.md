@@ -128,3 +128,9 @@ Following list of tools and technologies have been finalized.
 * Generalized RiveScript responses to include JSON objects as well as text messages to support more sophisticated functionality
 * Added UUID support to uniquely identify a user in Web Interface
 * Added more bot substitutions
+## Week 7: Jun 15 to Jun 21
+* Added React Constants for front end which are mirrors of Java constants
+* Modified width of bubbles depending on device. For smaller screens bubble size is relatively larger
+* Added DBpedia card to helper template shown when the bot starts
+* Now asking bot if DBpedia is live makes multiple checks (DBpedia, Resource, SPARQL)
+* NL Queries are pre-processed in RiveScript for example tell [me] [about] * => *
