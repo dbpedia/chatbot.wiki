@@ -134,3 +134,4 @@ Following list of tools and technologies have been finalized.
 * Added DBpedia card to helper template shown when the bot starts
 * Now asking bot if DBpedia is live makes multiple checks (DBpedia, Resource, SPARQL)
 * NL Queries are pre-processed in RiveScript for example tell [me] [about] * => *
+* Handled Disambiguation Scenario
