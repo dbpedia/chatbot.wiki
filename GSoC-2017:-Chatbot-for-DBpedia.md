@@ -57,7 +57,7 @@ Following list of tools and technologies have been finalized.
 * **Java:** Web Server Language: 
 * **Spring:** REST/Web Framework
 * **Rivescript:** Chat Framework
-* **Gradle:** Java Dependency Management
+* **Maven:** Java Dependency Management
 
 ## Front End Technologies
 * **Node & NPM:** Installing and managing front end tools such as Bower
