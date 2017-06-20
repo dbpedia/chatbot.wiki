@@ -136,3 +136,5 @@ Following list of tools and technologies have been finalized.
 * NL Queries are pre-processed in RiveScript for example tell [me] [about] * => *
 * Handled Disambiguation Scenario
 * Loading Animation for Web Interface
+* Added similar entities using Genesis
+* Improved test coverage and added Test Runner
