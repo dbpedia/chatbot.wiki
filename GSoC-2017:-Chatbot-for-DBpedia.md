@@ -139,3 +139,4 @@ Following list of tools and technologies have been finalized.
 * Loading Animation for Web Interface
 * Added similar entities using Genesis
 * Improved test coverage and added Test Runner
+## Week 8: Jun 22 to Jun 28
