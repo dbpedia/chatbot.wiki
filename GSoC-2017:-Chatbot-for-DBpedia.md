@@ -72,6 +72,7 @@ Following list of tools and technologies have been finalized.
 * **Git:** Version Control
 * **GitHub:** Version Control Management
 * **GitLab:** Continuous Integration
+* **Testing:** jUnit
 * **Logging:** CouchDB
 
 ## Analytics
