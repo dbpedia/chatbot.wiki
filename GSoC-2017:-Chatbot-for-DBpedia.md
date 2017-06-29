@@ -141,3 +141,10 @@ Following list of tools and technologies have been finalized.
 * Improved test coverage and added Test Runner
 * Added Learn More option which shows Similar and Related as Quick Reply bubbles
 ## Week 8: Jun 22 to Jun 28
+* Added Spring Data Repository Support
+* Added Smart Replies to both Web and FB
+* Added Feedback for every interaction for fine grained user feedback
+* Created UI for Feature Request or Feedback
+* Added Tests and more RiveScript Scenarios
+* UI changes to make options menu more presentable in Web Interface by implementing an overlay
+* Minor Bug Fixes
