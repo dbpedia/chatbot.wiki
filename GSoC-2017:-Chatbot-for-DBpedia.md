@@ -148,3 +148,4 @@ Following list of tools and technologies have been finalized.
 * Added Tests and more RiveScript Scenarios
 * UI changes to make options menu more presentable in Web Interface by implementing an overlay
 * Minor Bug Fixes
+## Week 9: Jun 29 to Jul 5
