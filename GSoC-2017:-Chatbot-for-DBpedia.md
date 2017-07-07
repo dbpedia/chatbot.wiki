@@ -149,3 +149,8 @@ Following list of tools and technologies have been finalized.
 * UI changes to make options menu more presentable in Web Interface by implementing an overlay
 * Minor Bug Fixes
 ## Week 9: Jun 29 to Jul 5
+* CouchDB Integration for Feedback and Chat History
+* Integrated WolframAlpha API for Question Answering
+* Integrated DBpedia Lookup and Spotlight for grounding entities
+* Integrated TMDB API for Movie and TV Shows
+## Week 10: Jul 6 to Jul 12
