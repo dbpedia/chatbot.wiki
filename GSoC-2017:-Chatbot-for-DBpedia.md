@@ -60,10 +60,21 @@ Following list of tools and technologies have been finalized.
 * **Maven:** Java Dependency Management
 
 ## Front End Technologies
-* **Node & NPM:** Installing and managing front end tools such as Bower
+* **Node & NPM:** Installing and managing front end packages
 * **Bootstrap:** Responsive CSS Framework
 * **React:** For Javascript Interactions and building interactive UI Components
 * **WebPack:** Bundler used for compiling React JSX to browser compatible and minified JS as well as LESS to CSS.
+
+## Platform Wrappers
+* **Messenger4j:** Facebook Messenger Wrapper
+* **jBot:** Slack Wrapper
+
+## APIs
+* **Jena:** For Querying DBpedia using SPARQL
+* **Genesis:** For entity summarization and fetching related and similar entities
+* **DBpedia Lookup:** Resolving text to DBpedia Entities
+* **DBpedia Spotlight:** Resolving text to DBpedia Entities
+* **TMDB:** For fetching Movie and TV Show information
 
 ## Tools
 * **IntelliJ:** Java IDE
