@@ -4,6 +4,7 @@ First of all I would like to thank everyone in the DBpedia team for selecting me
 The requirement of the project is to build a conversational Chatbot for DBpedia which would be deployed in at least two platforms. The following platforms were chosen to be in scope for the project:
 * A Web Interface
 * Facebook Messenger
+* Slack
 
 # Architecture
 ![Chatbot Architecture](http://i.imgur.com/f2pJ0gZ.png)
