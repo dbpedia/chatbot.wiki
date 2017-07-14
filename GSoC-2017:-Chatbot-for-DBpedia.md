@@ -165,3 +165,9 @@ Following list of tools and technologies have been finalized.
 * Integrated DBpedia Lookup and Spotlight for grounding entities
 * Integrated TMDB API for Movie and TV Shows
 ## Week 10: Jul 6 to Jul 12
+* Slack Integration
+* Standalone Feedback Page
+* Login & Admin Pages
+* RiveScript for DBpedia Lookup, Datasets
+## Week 11: Jul 13 to Jul 19
+* Chat Reporting Interface in Admin Section
