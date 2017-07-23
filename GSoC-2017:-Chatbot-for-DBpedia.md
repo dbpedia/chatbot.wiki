@@ -172,3 +172,9 @@ Following list of tools and technologies have been finalized.
 * RiveScript for DBpedia Lookup, Datasets
 ## Week 11: Jul 13 to Jul 19
 * Chat Reporting Interface in Admin Section
+* Adding Tests and fixing issues
+## Week 12: Jul 20 to Jul 26
+* Added RiveScript for Mappings & GSoC
+* Added dct:description for cards
+* Added icon for Slack
+* Added Test Cases
