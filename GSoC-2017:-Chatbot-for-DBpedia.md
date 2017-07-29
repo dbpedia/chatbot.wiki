@@ -178,3 +178,5 @@ Following list of tools and technologies have been finalized.
 * Added dct:description for cards
 * Added icon for Slack
 * Added Test Cases
+## Week 13: Jul 27 to Aug 2
+* Added Location Card based on Nomatim API and OpenStreet Map
