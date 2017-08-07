@@ -6,9 +6,12 @@ The requirement of the project is to build a conversational Chatbot for DBpedia 
 * Facebook Messenger
 * Slack
 
+# How to Run
+Production Environment
+
+
 # Core Capabilities
 The bot has the following core capabilities.
-
 
 # Architecture
 ![Chatbot Architecture](http://i.imgur.com/f2pJ0gZ.png)
@@ -26,6 +29,10 @@ The process by which the Chatbot server handles requests can be divided into 6 s
     * **Query DBpedia:** Then we query DBpedia to get the information about the resource.
 * **Generate Response:** The extracted response is summarized as needed using existing summarization tools and the response is customized for each platform.
 * **Send Response:** Finally the response is sent back to each platform. Additionally, for the web interface, the client side code to handle the responses are written using standard frontend technologies such as HTML, CSS and Javascript.
+
+# High Level Design
+
+# Continuous Integration & Continuous Deployment
 
 # Data Engineering
 
@@ -72,7 +79,7 @@ Following list of tools and technologies have been finalized.
 
 ## Platform Wrappers
 * **Messenger4j:** Facebook Messenger Wrapper
-* **jBot:** Slack Wrapper
+* **jSlack:** Slack Wrapper
 
 ## APIs
 * **Jena:** For Querying DBpedia using SPARQL
@@ -88,6 +95,7 @@ Following list of tools and technologies have been finalized.
 * **Git:** Version Control
 * **GitHub:** Version Control Management
 * **GitLab:** Continuous Integration
+* **Docker:** Containerization
 * **Testing:** jUnit
 * **Logging:** CouchDB
 
