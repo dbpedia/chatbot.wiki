@@ -187,3 +187,4 @@ Following list of tools and technologies have been finalized.
 * Started integration with GitLab CI
 * Updated Tests to be compliant with GitLab
 * Added Embed Functionality
+## Week 15: Aug 10 to Aug 16
