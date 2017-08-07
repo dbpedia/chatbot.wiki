@@ -183,3 +183,7 @@ Following list of tools and technologies have been finalized.
 * Added Location Card based on Nomatim API and OpenStreet Map
 * Added About Section
 * Added Spell Check and Ignore Words
+## Week 14: Aug 3 to Aug 9
+* Started integration with GitLab CI
+* Updated Tests to be compliant with GitLab
+* Added Embed Functionality
