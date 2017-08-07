@@ -6,6 +6,10 @@ The requirement of the project is to build a conversational Chatbot for DBpedia 
 * Facebook Messenger
 * Slack
 
+# Core Capabilities
+The bot has the following core capabilities.
+
+
 # Architecture
 ![Chatbot Architecture](http://i.imgur.com/f2pJ0gZ.png)
 
