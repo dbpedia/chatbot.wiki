@@ -7,7 +7,7 @@ The requirement of the project is to build a conversational Chatbot for DBpedia 
 * Slack
 
 # How to Run
-Production Environment
+Final Application: 
 
 
 # Core Capabilities
@@ -31,6 +31,8 @@ The process by which the Chatbot server handles requests can be divided into 6 s
 * **Send Response:** Finally the response is sent back to each platform. Additionally, for the web interface, the client side code to handle the responses are written using standard frontend technologies such as HTML, CSS and Javascript.
 
 # High Level Design
+![Text Question Workflow](https://drive.google.com/file/d/0BzSSdWMcNEAQbDlSUkY1TmljTFE/view?usp=sharing)
+
 
 # Continuous Integration & Continuous Deployment
 
