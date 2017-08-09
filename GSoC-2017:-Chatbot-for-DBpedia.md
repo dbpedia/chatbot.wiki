@@ -12,18 +12,29 @@ The requirement of the project is to build a conversational Chatbot for DBpedia 
 
 # Core Capabilities
 The bot has the following core capabilities.
+        * **Natural Language Question:** For example *Give me the capital of Germany* 
+        * **Location Requests:** Queries related to places such as *Where is the Eiffel Tower?*
+        * **Service Checks:** Checking if vital DBpedia services are online eg: *Is DBpedia Lookup working?*
+        * **Language Chapters:** Request for information about specific DBpedia Chapters eg: *DBpedia Arabic*
+        * **Banter:** Casual conversation such as *Hi*, *How are you?*
+
+
 
 # Architecture
 ![Chatbot Architecture](http://i.imgur.com/kB9fTOo.png)
 
 The process by which the Chatbot server handles requests can be divided into 6 steps as follows:
 * **Incoming Request:** Webhooks that handle incoming requests from each platform
-* **Request Classification:** Incoming requests can be classified into four types they are
-    * **Natural Language Question:** For example *‘Give me the capital of Germany’* 
-    * **Command Requests:** About, Help, etc.
-    * **Banter:** Casual conversation such as *'Hi'*, *'How are you?'*
+* **Request Routing:** Incoming requests are routing based on the type of request which could be a pure text request or a parameterized Request. Pure text requests requests are handled by the **Text Handler** and parameterized requests are handled by the **Template Handler**
+    * **Pure Text Requests:** A pure text request is basically a text message from the user. We use RiveScript to identify the intent of the message and classify it into the following types:
+        1. Natural Language Question
+        2. Location Requests
+        3. Service Checks
+        4. Language Chapters
+        5. Banter
+        6. Prepared/Template Responses
     * **Parameterized Requests:** When user clicks on links in information already presented. For example clicking on a Learn More button when presented information about Germany
-  The first three type of requests are handled by the **Text Handler** and parameterized requests are handled by the **Template Handler**
+  
 * **Session Management:** Store or retrieve user information if needed to service request
 * **Handling Natural Language Questions:** 
     * **Query QA Frameworks:** First the query is passed to the Question Answering Frameworks to find the answer for the query which could be a DBpedia resource, string, literal, etc.
