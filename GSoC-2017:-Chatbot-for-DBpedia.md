@@ -123,9 +123,11 @@ The mailing list dump (mbox file) was taken as input and pre-processed to remove
 * Removed reply sections to reduce redundancy
 * Removed unnecessary HTML tags, Whitespaces, Newlines, etc.
 
-### Tf-idf & K-Means Clustering
+### Tf-idf Vectorization
+The messages were converted to CSV and loaded into a Pandas Dataframe. Then the subject of each message was tokenized and stemmed using Porter's Stemmer. This stemmed output was used as input to a Tf-idf Vectorizer to convert the text input to a matrix array containing frequencies of each term in every message. The total number of features extracted were ~135
 
-Some of the major categories that are identified and clustered through the algorithm are:
+### K-Means Clustering
+The Tf-idf Vector was passed as input to the K-Means algorithm to cluster interesting topics or categories of questions which we could program into the bot. Some of the major categories that were identified and clustered through the algorithm are:
 * About DBpedia
 * DBpedia Lookup
 * DBpedia Datasets Download/Dump
