@@ -22,7 +22,8 @@ The process by which the Chatbot server handles requests can be divided into 6 s
     * **Natural Language Question:** For example *‘Give me the capital of Germany’* 
     * **Command Requests:** About, Help, etc.
     * **Banter:** Casual conversation such as *'Hi'*, *'How are you?'*
-    * **Parameter Requests:** When user clicks on links in information already presented. For example clicking on a Learn More button when presented information about Germany
+    * **Parameterized Requests:** When user clicks on links in information already presented. For example clicking on a Learn More button when presented information about Germany
+  The first three type of requests are handled by the **Text Handler** and parameterized requests are handled by the **Template Handler**
 * **Session Management:** Store or retrieve user information if needed to service request
 * **Handling Natural Language Questions:** 
     * **Query QA Frameworks:** First the query is passed to the Question Answering Frameworks to find the answer for the query which could be a DBpedia resource, string, literal, etc.
@@ -45,7 +46,7 @@ The process by which the Chatbot server handles requests can be divided into 6 s
 ![Location Question Workflow](http://i.imgur.com/X03iJ3V.png)
 
 ## Parameterized Request Workflow
-![Parameter Request Workflow](http://i.imgur.com/R0QnC09.png)
+![Parameterized Request Workflow](http://i.imgur.com/R0QnC09.png)
 
 # Continuous Integration & Continuous Deployment
 
