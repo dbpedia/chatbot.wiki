@@ -9,7 +9,6 @@ The requirement of the project is to build a conversational Chatbot for DBpedia 
 # How to Run
 **[Final Application Link](http://chat.dbpedia.org)**
 
-
 # Core Capabilities
 The bot has the following core capabilities.
         * **Natural Language Question:** For example *Give me the capital of Germany* 
@@ -33,13 +32,8 @@ The process by which the Chatbot server handles requests can be divided into 6 s
         4. Language Chapters
         5. Banter
         6. Prepared/Template Responses
-    * **Parameterized Requests:** When user clicks on links in information already presented. For example clicking on a Learn More button when presented information about Germany
-  
-* **Session Management:** Store or retrieve user information if needed to service request
-* **Handling Natural Language Questions:** 
-    * **Query QA Frameworks:** First the query is passed to the Question Answering Frameworks to find the answer for the query which could be a DBpedia resource, string, literal, etc.
-    * **Query DBpedia:** Then we query DBpedia to get the information about the resource.
-* **Generate Response:** The extracted response is summarized as needed using existing summarization tools and the response is customized for each platform.
+    * **Parameterized Requests:** When user clicks on links in information already presented. For example clicking on a Learn More button when presented information about Germany  
+* **Generate Response:** The response from either handler is converted to a format that is suitable for each platform.
 * **Send Response:** Finally the response is sent back to each platform. Additionally, for the web interface, the client side code to handle the responses are written using standard frontend technologies such as HTML, CSS and Javascript.
 
 # High Level Design
@@ -48,6 +42,15 @@ The process by which the Chatbot server handles requests can be divided into 6 s
 
 ### Natural Language Question Workflow
 ![Natural Language Question Workflow](http://i.imgur.com/6UD2H6W.png)
+* **Handling Natural Language Questions:** 
+    * **Query QA Frameworks:** First the query is passed to the Question Answering Frameworks to find the answer for the query which could be a DBpedia resource, string, literal, etc.
+    * **Query DBpedia:** Then we query DBpedia to get the information about the resource.
+
+* Disambiguation + Pagination
+
+The extracted response is summarized as needed using existing summarization tools and the response is customized for each platform.
+
+Properties
 
 ### Template Workflow
 ![Template Workflow](http://i.imgur.com/6wnUqWK.png)
@@ -61,13 +64,14 @@ The process by which the Chatbot server handles requests can be divided into 6 s
 # Continuous Integration & Continuous Deployment
 
 # Data Engineering
+## Infobox Properties
 
-## Data Sources
+## RiveScript Prepared/Templatized Responses
+
+### Data Sources
 * **DBpedia Discussion and Developers Mailing Lists:** Collected mailing list to find interesting question answer threads that could be used for creating conversational scenarios for the bot.
 
-## Data Cleanup Tasks
-
-### Mailing List
+### Data Cleanup Tasks
 The mailing list dump (mbox file) was taken as input and pre-processed to remove undesired messages based on the criteria mentioned in subsequent sections. The result from pre-processing was stored in a JSON file with the key being the subject and all associated messages were stored as an array for further processing.
 
 #### Exclusions
