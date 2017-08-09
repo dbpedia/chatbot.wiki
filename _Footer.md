@@ -1,0 +1,1 @@
+If you have any questions about your project or related issues you are encouraged to pose them via our [support page](https://dbpedia.atlassian.net/wiki/questions).
