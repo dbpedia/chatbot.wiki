@@ -94,7 +94,8 @@ This section details the workflow for both text based requests and parameterized
 # Data Engineering
 ## Infobox Properties
 
-## RiveScript Prepared/Templatized Responses
+## Prepared/Templatized Responses (RiveScript)
+For answering questions related to DBpedia we used DBpedia's mailing lists to craft rule based responses with the help of RiveScript. The next few sections detail the process in detail.
 
 ### Data Sources
 * **DBpedia Discussion and Developers Mailing Lists:** Collected mailing list to find interesting question answer threads that could be used for creating conversational scenarios for the bot.
