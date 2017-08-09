@@ -44,6 +44,9 @@ The process by which the Chatbot server handles requests can be divided into 6 s
 ## Location Question Workflow
 ![Location Question Workflow](http://i.imgur.com/X03iJ3V.png)
 
+## Parameterized Request Workflow
+![Parameter Request Workflow](http://i.imgur.com/R0QnC09.png)
+
 # Continuous Integration & Continuous Deployment
 
 # Data Engineering
