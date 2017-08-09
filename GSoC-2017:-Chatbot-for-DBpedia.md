@@ -77,15 +77,6 @@ The process by which the Chatbot server handles requests can be divided into 6 s
 
 ### Natural Language Question Workflow
 ![Natural Language Question Workflow](http://i.imgur.com/6UD2H6W.png)
-* **Handling Natural Language Questions:** 
-    * **Query QA Frameworks:** First the query is passed to the Question Answering Frameworks to find the answer for the query which could be a DBpedia resource, string, literal, etc.
-    * **Query DBpedia:** Then we query DBpedia to get the information about the resource.
-
-* Disambiguation + Pagination
-
-The extracted response is summarized as needed using existing summarization tools and the response is customized for each platform.
-
-Properties
 
 ### Location Question Workflow
 ![Location Question Workflow](http://i.imgur.com/X03iJ3V.png)
