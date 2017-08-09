@@ -87,7 +87,7 @@ This section details the workflow for both text based requests and parameterized
 ![Template Workflow](http://i.imgur.com/6wnUqWK.png)
 
 ## Parameterized Request Workflow
-![Parameterized Request Workflow](http://i.imgur.com/R0QnC09.png)
+![Parameterized Request Workflow](http://i.imgur.com/uuxifci.png)
 
 # Continuous Integration & Continuous Deployment
 
