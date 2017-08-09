@@ -97,7 +97,8 @@ The bot can show important attributes about an entity similar to the Infobox pro
 
 For a given class we found the total number of occurrences of that class in the entire Knowledge Graph. Then we extracted all `rdfs:domain` properties for that class. We calculated the number of *distinct* occurrences of each individual property in the Knowledge Graph. We used both these information to develop a *Relevance Score* (between 0-1) for each property for the given class which is basically:
 
-![Equation](http://i.imgur.com/tayBXL9.png) 
+![Relevance Score Equation](http://i.imgur.com/7legmNL.png)
+
 where *Np* is the number of distinct occurrences of the Property and *Nc* is the number distinct occurrences of the Class in the Knowledge Base.
 
 For a given entity we take all the `rdf:types` in the `http://dbpedia.org/ontology/` namespace and all available properties of the entity. We then find the top properties for each class and verify if they exist for the given entity. If they do then we shortlist those properties and display the top N properties to the user which are ranked by their *Relevance Score*.
