@@ -3,8 +3,8 @@ First of all I would like to thank everyone in the DBpedia team for selecting me
 # Project Description
 The project presents a conversational Chatbot for DBpedia which can be accessed through the following platforms:
 * A Web Interface
-* Facebook Messenger
 * Slack
+* Facebook Messenger
 
 There are three main challenges in this task. First is understanding the query presented by the user, second is fetching relevant information based on the query through DBpedia or other sources and finally tailoring the responses based on the standards of each platform and developing subsequent user interactions with the Chatbot.
 
@@ -29,30 +29,30 @@ The bot tries to answer text based questions of the following types:
 * Give me the capital of Germany
 * Who is Obama?
 
-### Location Requests
+### Location Information
 * Where is the Eiffel Tower?
 * Where is France's capital?
 
 ### Service Checks
-Users can ask the bot to
+Users can ask the bot to check if vital DBpedia services are operational.
+* Is DBpedia down?
+* Is lookup online?
 
 ### Language Chapters
+Users can ask basic information about specific DBpedia local chapters.
+* DBpedia Arabic
+* German DBpedia
 
 ### Templates
-These are predominantly questions related to DBpedia for which the bot provides pre-defined templatized answers. Some examples include:
-1. What is DBpedia?
-2. How can I contribute?
-3. Where can I find the mapping tool?
+These are predominantly questions related to DBpedia for which the bot provides predefined templatized answers. Some examples include:
+* What is DBpedia?
+* How can I contribute?
+* Where can I find the mapping tool?
 
 ### Banter
-
-* **Natural Language Question:** For example *Give me the capital of Germany* 
-* **Location Requests:** Queries related to places such as *Where is the Eiffel Tower?*
-* **Service Checks:** Checking if vital DBpedia services are online eg: *Is DBpedia Lookup working?*
-* **Language Chapters:** Request for information about specific DBpedia Chapters eg: *DBpedia Arabic*
-* **Banter:** Casual conversation such as *Hi*, *How are you?*
-
-Interactive scenarios which we call Parameterized Requests are handled separately.
+Messages which are casual in nature fall under this category. For example:
+* Hi
+* What is your name?
 
 # Architecture
 ![Chatbot Architecture](http://i.imgur.com/kB9fTOo.png)
