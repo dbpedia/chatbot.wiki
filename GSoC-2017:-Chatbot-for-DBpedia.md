@@ -114,9 +114,6 @@ Following list of tools and technologies have been finalized.
 * **Testing:** jUnit
 * **Logging:** CouchDB
 
-## Analytics
-* Google Analytics
-
 # Weekly Updates
 > The following section tracks the weekly progress that was completed.
 
