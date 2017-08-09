@@ -93,6 +93,11 @@ This section details the workflow for both text based requests and parameterized
 
 # Data Engineering
 ## Infobox Properties
+The bot can show important attributes about an entity similar to the Infobox properties shown in Wikipedia. To develop this feature we took a list of all DBpedia classes (namespace http://dbpedia.org/ontology/) that could be potential `rdf:types` for a given entity. 
+
+For a given class we found the total number of occurrences of that class in the entire Knowledge Graph. Then we extracted all `rdfs:domain` properties for that class. We calculated the number of *distinct* occurrences of each individual property in the Knowledge Graph. We used both these information to develop a score (between 0-1) for each property for the given class which is basically:
+[Equation](http://i.imgur.com/tayBXL9.png)
+
 
 
 ## Prepared/Templatized Responses (RiveScript)
@@ -272,3 +277,6 @@ Following list of tools and technologies have been finalized.
 * Added Embed Functionality
 ## Week 15: Aug 10 to Aug 16
 * Final Documentation
+***
+
+***
