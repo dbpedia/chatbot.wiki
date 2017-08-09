@@ -279,7 +279,7 @@ Following list of tools and technologies have been finalized.
 * Updated Tests to be compliant with GitLab
 * Added Embed Functionality
 ## Week 15: Aug 10 to Aug 16
-* Final Documentation
+* Writing Final Documentation
 ***
 
 ***
