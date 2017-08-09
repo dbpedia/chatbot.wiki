@@ -52,11 +52,11 @@ The extracted response is summarized as needed using existing summarization tool
 
 Properties
 
-### Template Workflow
-![Template Workflow](http://i.imgur.com/6wnUqWK.png)
-
 ### Location Question Workflow
 ![Location Question Workflow](http://i.imgur.com/X03iJ3V.png)
+
+### Template Workflow
+![Template Workflow](http://i.imgur.com/6wnUqWK.png)
 
 ## Parameterized Request Workflow
 ![Parameterized Request Workflow](http://i.imgur.com/R0QnC09.png)
