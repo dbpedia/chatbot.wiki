@@ -93,12 +93,14 @@ This section details the workflow for both text based requests and parameterized
 
 # Data Engineering
 ## Infobox Properties
-The bot can show important attributes about an entity similar to the Infobox properties shown in Wikipedia. To develop this feature we took a list of all DBpedia classes (namespace http://dbpedia.org/ontology/) that could be potential `rdf:types` for a given entity. 
+The bot can show important attributes about an entity similar to the Infobox properties shown in Wikipedia. To develop this feature we took a list of all DBpedia classes (namespace `http://dbpedia.org/ontology/`) that could be potential `rdf:types` for a given entity. 
 
-For a given class we found the total number of occurrences of that class in the entire Knowledge Graph. Then we extracted all `rdfs:domain` properties for that class. We calculated the number of *distinct* occurrences of each individual property in the Knowledge Graph. We used both these information to develop a score (between 0-1) for each property for the given class which is basically:
-[Equation](http://i.imgur.com/tayBXL9.png)
+For a given class we found the total number of occurrences of that class in the entire Knowledge Graph. Then we extracted all `rdfs:domain` properties for that class. We calculated the number of *distinct* occurrences of each individual property in the Knowledge Graph. We used both these information to develop a *Relevance Score* (between 0-1) for each property for the given class which is basically:
 
+![Equation](http://i.imgur.com/tayBXL9.png) 
+where *Np* is the number of distinct occurrences of the Property and *Nc* is the number distinct occurrences of the Class in the Knowledge Base.
 
+For a given entity we take all the `rdf:types` in the `http://dbpedia.org/ontology/` namespace and all available properties of the entity. We then find the top properties for each class and verify if they exist for the given entity. If they do then we shortlist those properties and display the top N properties to the user which are ranked by their *Relevance Score*.
 
 ## Prepared/Templatized Responses (RiveScript)
 For answering questions related to DBpedia we used DBpedia's mailing lists to craft rule based responses with the help of RiveScript. The next few sections detail the process in detail.
