@@ -14,7 +14,7 @@ The requirement of the project is to build a conversational Chatbot for DBpedia 
 The bot has the following core capabilities.
 
 # Architecture
-![Chatbot Architecture](http://i.imgur.com/f2pJ0gZ.png)
+![Chatbot Architecture](http://i.imgur.com/FaPPXOY.png)
 
 The process by which the Chatbot server handles requests can be divided into 6 steps as follows:
 * **Incoming Request:** Webhooks that handle incoming requests from each platform
@@ -22,7 +22,7 @@ The process by which the Chatbot server handles requests can be divided into 6 s
     * **Natural Language Question:** For example *‘Give me the capital of Germany’* 
     * **Command Requests:** About, Help, etc.
     * **Banter:** Casual conversation such as *'Hi'*, *'How are you?'*
-    * **Parameterized Requests:** When user clicks on links in information already presented. For example clicking on a Learn More button when presented information about Germany
+    * **Parameter Requests:** When user clicks on links in information already presented. For example clicking on a Learn More button when presented information about Germany
 * **Session Management:** Store or retrieve user information if needed to service request
 * **Handling Natural Language Questions:** 
     * **Query QA Frameworks:** First the query is passed to the Question Answering Frameworks to find the answer for the query which could be a DBpedia resource, string, literal, etc.
