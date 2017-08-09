@@ -14,7 +14,7 @@ The requirement of the project is to build a conversational Chatbot for DBpedia 
 The bot has the following core capabilities.
 
 # Architecture
-![Chatbot Architecture](http://i.imgur.com/FaPPXOY.png)
+![Chatbot Architecture](http://i.imgur.com/kB9fTOo.png)
 
 The process by which the Chatbot server handles requests can be divided into 6 steps as follows:
 * **Incoming Request:** Webhooks that handle incoming requests from each platform
