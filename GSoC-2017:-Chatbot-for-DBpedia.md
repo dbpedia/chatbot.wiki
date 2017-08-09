@@ -1,23 +1,58 @@
 First of all I would like to thank everyone in the DBpedia team for selecting me for this Chatbot project. I would also like to thank my mentor Ricardo for helping me by giving valuable feedback during the proposal phase as well as selecting me for working on this project.
 
 # Project Description
-The requirement of the project is to build a conversational Chatbot for DBpedia which would be deployed in at least two platforms. The following platforms were chosen to be in scope for the project:
+The project presents a conversational Chatbot for DBpedia which can be accessed through the following platforms:
 * A Web Interface
 * Facebook Messenger
 * Slack
+
+There are three main challenges in this task. First is understanding the query presented by the user, second is fetching relevant information based on the query through DBpedia or other sources and finally tailoring the responses based on the standards of each platform and developing subsequent user interactions with the Chatbot.
 
 # How to Run
 **[Final Application Link](http://chat.dbpedia.org)**
 
 # Core Capabilities
-The bot has the following core capabilities.
-        * **Natural Language Question:** For example *Give me the capital of Germany* 
-        * **Location Requests:** Queries related to places such as *Where is the Eiffel Tower?*
-        * **Service Checks:** Checking if vital DBpedia services are online eg: *Is DBpedia Lookup working?*
-        * **Language Chapters:** Request for information about specific DBpedia Chapters eg: *DBpedia Arabic*
-        * **Banter:** Casual conversation such as *Hi*, *How are you?*
+The bot is capable of responding to users in the form of simple short text messages or through more elaborate interactive messages. Users can communicate or respond to the bot through text and also through interactions (such as clicking on buttons/links).
 
+There are 4 main purposes for the bot. They are:
+1. Answering factual questions
+2. Answering questions related to DBpedia
+3. Expose the research work being done in DBpedia as product features. For example:
+    * **AKSW Genesis:** We use APIs from the Genesis project to show similar and related information for a particular entity.
+    * **WDAqua QANARY:** We use WDAqua's QANARY Service to answer some of the factual questions that are posed to the bot.
+4. Casual conversation/banter
 
+## Text Based Questions
+The bot tries to answer text based questions of the following types:
+
+### Natural Language Questions
+* Give me the capital of Germany
+* Who is Obama?
+
+### Location Requests
+* Where is the Eiffel Tower?
+* Where is France's capital?
+
+### Service Checks
+Users can ask the bot to
+
+### Language Chapters
+
+### Templates
+These are predominantly questions related to DBpedia for which the bot provides pre-defined templatized answers. Some examples include:
+1. What is DBpedia?
+2. How can I contribute?
+3. Where can I find the mapping tool?
+
+### Banter
+
+* **Natural Language Question:** For example *Give me the capital of Germany* 
+* **Location Requests:** Queries related to places such as *Where is the Eiffel Tower?*
+* **Service Checks:** Checking if vital DBpedia services are online eg: *Is DBpedia Lookup working?*
+* **Language Chapters:** Request for information about specific DBpedia Chapters eg: *DBpedia Arabic*
+* **Banter:** Casual conversation such as *Hi*, *How are you?*
+
+Interactive scenarios which we call Parameterized Requests are handled separately.
 
 # Architecture
 ![Chatbot Architecture](http://i.imgur.com/kB9fTOo.png)
@@ -98,8 +133,11 @@ Following list of tools and technologies have been finalized.
 ## Server Side Technologies
 * **Java:** Web Server Language: 
 * **Spring:** REST/Web Framework
-* **Rivescript:** Chat Framework
 * **Maven:** Java Dependency Management
+
+## Chat Libraries
+* **Rivescript:** Chat Library
+* **Eliza:** Conversational Bot Library
 
 ## Front End Technologies
 * **Node & NPM:** Installing and managing front end packages
