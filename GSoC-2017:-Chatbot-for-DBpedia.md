@@ -94,6 +94,7 @@ This section details the workflow for both text based requests and parameterized
 # Data Engineering
 ## Infobox Properties
 
+
 ## Prepared/Templatized Responses (RiveScript)
 For answering questions related to DBpedia we used DBpedia's mailing lists to craft rule based responses with the help of RiveScript. The next few sections detail the process in detail.
 
@@ -121,6 +122,15 @@ The mailing list dump (mbox file) was taken as input and pre-processed to remove
 #### Message Body
 * Removed reply sections to reduce redundancy
 * Removed unnecessary HTML tags, Whitespaces, Newlines, etc.
+
+### Tf-idf & K-Means Clustering
+
+Some of the major categories that are identified and clustered through the algorithm are:
+* About DBpedia
+* DBpedia Lookup
+* DBpedia Datasets Download/Dump
+* DBpedia Release
+* DBpedia Extraction Framework
 
 # Tools & Technologies
 Following list of tools and technologies have been finalized.
