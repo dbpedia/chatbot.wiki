@@ -89,7 +89,10 @@ This section details the workflow for both text based requests and parameterized
 ## Parameterized Request Workflow
 ![Parameterized Request Workflow](http://i.imgur.com/uuxifci.png)
 
-# Continuous Integration & Continuous Deployment
+# Release Management (CI/CD)
+## Version Control
+
+## Continuous Integration & Continuous Deployment (CI & CD)
 
 # Data Engineering
 ## Infobox Properties
