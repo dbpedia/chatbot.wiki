@@ -91,8 +91,18 @@ This section details the workflow for both text based requests and parameterized
 
 # Release Management (CI & CD)
 ## Version Control
+For version control we use Git + GitHub along with Git-Flow for overall branch management. We primarily use the develop branch for development and staging and the master branch for production deployments. More details on how GitFlow works can be found [here](https://datasift.github.io/gitflow/IntroducingGitFlow.html).
 
 ## Continuous Integration & Continuous Deployment (CI & CD)
+We use GitLab for Continuous Integration and Continuous Deployment. Once a commit is made either to the develop or master branch, a GitLab pipeline is executed which consists of three stages namely:
+1. Test
+2. Package
+3. Deploy
+In the test stage all tests associated with the project are executed and its an atomic operation. Only when all tests pass does the pipeline move to the next stage. 
+
+In the package stage we create a Docker image after downloading both Maven and Node dependencies using the `mvn clean install` and `npm install` commands. Finally the Docker image is uploaded to GitLab.
+
+In the deploy stage we login to the nc9 server and use the created Docker image to deploy the application with appropriate Environment Configurations.
 
 # Data Engineering
 ## Infobox Properties
