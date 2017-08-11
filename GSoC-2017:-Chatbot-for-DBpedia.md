@@ -98,6 +98,7 @@ We use GitLab for Continuous Integration and Continuous Deployment. Once a commi
 1. Test
 2. Package
 3. Deploy
+
 In the test stage all tests associated with the project are executed and its an atomic operation. Only when all tests pass does the pipeline move to the next stage. 
 
 In the package stage we create a Docker image after downloading both Maven and Node dependencies using the `mvn clean install` and `npm install` commands. Finally the Docker image is uploaded to GitLab.
