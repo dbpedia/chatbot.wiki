@@ -294,3 +294,4 @@ Following list of tools and technologies have been finalized.
 * Added Embed Functionality
 ## Week 15: Aug 10 to Aug 16
 * Writing Final Documentation
+* Deployment to DBpedia's AKSW NC9 Servers
