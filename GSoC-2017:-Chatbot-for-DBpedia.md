@@ -1,7 +1,7 @@
 First of all I would like to thank everyone in the DBpedia team for selecting me for this Chatbot project. I would also like to thank my mentor Ricardo for helping me by giving valuable feedback during the proposal phase as well as selecting me for working on this project.
 
 # Project Description
-The project presents a conversational Chatbot for DBpedia which can be accessed through the following platforms:
+DBpedia Chatbot is a conversational chatbot for DBpedia which is accessible through the following platforms:
 * A Web Interface
 * Slack
 * Facebook Messenger
