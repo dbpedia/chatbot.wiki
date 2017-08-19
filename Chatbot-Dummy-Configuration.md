@@ -25,3 +25,9 @@ tmdb.apiKey = tmdb-key
 
 wolfram.apiKey = wolfram-key
 ```
+
+To run the application go to the project folder in Terminal and execute the following commands:
+```
+mvn clean install
+mvn spring-boot:run
+```
