@@ -1,6 +1,8 @@
 # Instructions
 Create a configuration file such as `application.properties` in the `src/main/resources` folder.
 
+*Please note that using the dummy configuration file can result in some features being unavailable since they may require the requisite API services.*
+
 ```
 admin.username = admin
 admin.password = password
