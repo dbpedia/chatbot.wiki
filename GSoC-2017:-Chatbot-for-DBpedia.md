@@ -8,7 +8,7 @@ DBpedia Chatbot is a conversational chatbot for DBpedia which is accessible thro
 
 There are three main challenges in this task. First is understanding the query presented by the user, second is fetching relevant information based on the query through DBpedia or other sources and finally tailoring the responses based on the standards of each platform and developing subsequent user interactions with the Chatbot.
 
-**[Final Application](http://chat.dbpedia.org)**
+## **[Final Application](http://chat.dbpedia.org)**
 
 # Core Capabilities
 The bot is capable of responding to users in the form of simple short text messages or through more elaborate interactive messages. Users can communicate or respond to the bot through text and also through interactions (such as clicking on buttons/links).
