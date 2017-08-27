@@ -112,7 +112,7 @@ For a given class we found the total number of occurrences of that class in the 
 
 ![Relevance Score Equation](http://i.imgur.com/7legmNL.png)
 
-where *Np* is the number of distinct occurrences of the Property and *Nc* is the number distinct occurrences of the Class in the Knowledge Base.
+where *Np* is the number of distinct occurrences of the Property and *Nc* is the number of distinct occurrences of the Class in the Knowledge Base.
 
 For a given entity we take all the `rdf:types` in the `http://dbpedia.org/ontology/` namespace and all available properties of the entity. We then find the top properties for each class and verify if they exist for the given entity. If they do then we shortlist those properties and display the top N properties to the user which are ranked by their *Relevance Score*.
 
