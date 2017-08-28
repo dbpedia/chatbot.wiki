@@ -1,5 +1,7 @@
 **Please note all code/commits created in this repository were part of GSoC 2017. Please find the full commit list [here](https://github.com/dbpedia/chatbot/commits?author=ram-g-athreya)**
 
+### **[Final Application](http://chat.dbpedia.org)**
+
 If you would like to setup the project locally please check the [README](https://github.com/dbpedia/chatbot/blob/master/README.md) section of the project.
 
 First of all I would like to thank everyone in the DBpedia team for selecting me for this Chatbot project. I would also like to thank my mentor Ricardo for helping me by giving valuable feedback during the proposal phase as well as selecting me for working on this project.
@@ -11,8 +13,6 @@ DBpedia Chatbot is a conversational chatbot for DBpedia which is accessible thro
 * Facebook Messenger
 
 There are three main challenges in this task. First is understanding the query presented by the user, second is fetching relevant information based on the query through DBpedia or other sources and finally tailoring the responses based on the standards of each platform and developing subsequent user interactions with the Chatbot.
-
-### **[Final Application](http://chat.dbpedia.org)**
 
 # Core Capabilities
 The bot is capable of responding to users in the form of simple short text messages or through more elaborate interactive messages. Users can communicate or respond to the bot through text and also through interactions (such as clicking on buttons/links).
