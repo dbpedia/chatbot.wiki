@@ -1,6 +1,6 @@
-**Please note all code/commits created in this repository were part of GSoC 2017. Please find the full commit list [here](https://github.com/dbpedia/chatbot/commits?author=ram-g-athreya)**
-
 ### **[Final Application](http://chat.dbpedia.org)**
+
+**Please note all code/commits created in this repository were part of GSoC 2017. Please find the full commit list [here](https://github.com/dbpedia/chatbot/commits?author=ram-g-athreya)**
 
 If you would like to setup the project locally please check the [README](https://github.com/dbpedia/chatbot/blob/master/README.md) section of the project.
 
