@@ -1,3 +1,5 @@
+**Please note all code/commits created in this repository were part of GSoC 2017**
+
 First of all I would like to thank everyone in the DBpedia team for selecting me for this Chatbot project. I would also like to thank my mentor Ricardo for helping me by giving valuable feedback during the proposal phase as well as selecting me for working on this project.
 
 # Project Description
