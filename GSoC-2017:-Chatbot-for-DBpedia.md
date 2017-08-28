@@ -1,4 +1,4 @@
-**Please note all code/commits created in this repository were part of GSoC 2017**
+**Please note all code/commits created in this repository were part of GSoC 2017. If you would like to setup the project locally please check the [README](https://github.com/dbpedia/chatbot/blob/master/README.md) section of the project.**
 
 First of all I would like to thank everyone in the DBpedia team for selecting me for this Chatbot project. I would also like to thank my mentor Ricardo for helping me by giving valuable feedback during the proposal phase as well as selecting me for working on this project.
 
