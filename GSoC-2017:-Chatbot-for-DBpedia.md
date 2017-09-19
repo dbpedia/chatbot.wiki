@@ -97,6 +97,8 @@ This section details the workflow for both text based requests and parameterized
 For version control we use Git + GitHub along with Git-Flow for overall branch management. We primarily use the develop branch for development and staging and the master branch for production deployments. More details on how GitFlow works can be found [here](https://datasift.github.io/gitflow/IntroducingGitFlow.html).
 
 ## Continuous Integration & Continuous Deployment (CI & CD)
+[GitLab Project Link](https://gitlab.com/ram-g-athreya/chatbot)
+
 We use GitLab for Continuous Integration and Continuous Deployment. Once a commit is made either to the develop or master branch, a GitLab pipeline is executed which consists of three stages namely:
 1. Test
 2. Package
